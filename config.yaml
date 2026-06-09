@@ -1,0 +1,16 @@
+server:
+  port: 8083
+  mode: debug
+
+database:
+  driver: sqlite
+  dsn: "file:data/project-board.db?_pragma=journal_mode(WAL)&_pragma=foreign_keys(1)"
+
+jwt:
+  secret: "project-board-jwt-secret-key-2024"
+  expire_hour: 72
+  issuer: "project-board"
+
+log:
+  level: info
+  format: json
